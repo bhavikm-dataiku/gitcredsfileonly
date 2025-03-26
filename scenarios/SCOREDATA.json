@@ -2,7 +2,7 @@
   "type": "step_based",
   "name": "Score Data",
   "active": false,
-  "runAsUser": "bhaviknew",
+  "runAsUser": "admin",
   "checklists": {
     "checklists": []
   },
@@ -29,7 +29,7 @@
         "minute": 0,
         "hour": 2,
         "timezone": "SERVER",
-        "lastUpdate": 1722614753072
+        "lastUpdate": 1743030687779
       }
     }
   ],
@@ -40,6 +40,8 @@
         "id": "check_WARNING_d_job_postings",
         "type": "check_dataset",
         "name": "Verify upstream",
+        "enabled": true,
+        "alwaysShowComment": false,
         "runConditionType": "RUN_IF_STATUS_MATCH",
         "runConditionStatuses": [
           "SUCCESS",
@@ -67,6 +69,8 @@
         "id": "build_0_true_d_test_scored",
         "type": "build_flowitem",
         "name": "Build downstream",
+        "enabled": true,
+        "alwaysShowComment": false,
         "runConditionType": "RUN_IF_STATUS_MATCH",
         "runConditionStatuses": [
           "SUCCESS",
@@ -95,5 +99,6 @@
     ]
   },
   "automationLocal": false,
-  "customFields": {}
+  "customFields": {},
+  "markedAsTest": false
 }
