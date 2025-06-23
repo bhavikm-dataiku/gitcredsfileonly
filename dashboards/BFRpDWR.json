@@ -2,6 +2,7 @@
   "checklists": {
     "checklists": []
   },
+  "columnNumber": 36,
   "creationTag": {
     "extendedProperties": {},
     "lastModifiedBy": {
@@ -30,10 +31,10 @@
               "size": 1
             },
             "box": {
-              "height": 7,
+              "height": 21,
               "left": 0,
               "top": 0,
-              "width": 6
+              "width": 18
             },
             "clickAction": "DO_NOTHING",
             "displayMode": "INSIGHT",
@@ -72,10 +73,10 @@
               "size": 1
             },
             "box": {
-              "height": 7,
-              "left": 6,
+              "height": 21,
+              "left": 18,
               "top": 0,
-              "width": 6
+              "width": 18
             },
             "clickAction": "DO_NOTHING",
             "displayMode": "INSIGHT",
