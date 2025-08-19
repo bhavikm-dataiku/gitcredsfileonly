@@ -49,7 +49,9 @@
   "bundleContainerSettings": {
     "remapping": {
       "connections": [],
-      "codeEnvs": []
+      "codeEnvs": [],
+      "containerExecs": [],
+      "enableContainerExecRemapping": false
     },
     "codeEnvsBehavior": {
       "envImportSpecificationMode": "SPECIFIED",
@@ -62,6 +64,7 @@
     {
       "user": "bhavik",
       "admin": true,
+      "editPermissions": false,
       "readProjectContent": false,
       "writeProjectContent": true,
       "exportDatasetsData": true,
@@ -79,6 +82,7 @@
     {
       "user": "bhavik.mehta@dataiku.com",
       "admin": true,
+      "editPermissions": false,
       "readProjectContent": false,
       "writeProjectContent": true,
       "exportDatasetsData": true,
@@ -104,9 +108,12 @@
     "flowDisplaySettings": {
       "zonesGraphRenderingAlgorithm": "DOT_OLDRANK",
       "zonesGraphConnectZones": true,
-      "zonesGraphForJobs": true
+      "zonesGraphForJobs": true,
+      "respectTraversalOrder": false,
+      "zonesManualPositioning": false
     },
     "gitCommitMode": "AUTO",
+    "useRemoteGit": true,
     "disableAutomaticTriggers": false,
     "integrations": {
       "integrations": []
